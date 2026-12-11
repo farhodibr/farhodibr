@@ -2,7 +2,7 @@
 
 I’m completing my M.S. in Data Science at CUNY School of Professional Studies. I’m open to roles in data science, data analytics, and data engineering where I can build reliable data pipelines, analyze real-world data, and communicate what I find.
 
-### Featured project · NYC Mobility Digital Twin
+### Featured project · NYC Mobility Digital Twin https://github.com/farhodibr/nyc-mobility-digital-twin
 
 For my capstone, I studied how subway disruptions affect ride-hail demand in New York City. I built a Databricks pipeline that forecasts hourly pickups by zone and publishes the results to an interactive map.
 
